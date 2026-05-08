@@ -1,0 +1,307 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Inglés (Estados Unidos) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\AeroTest.rc2""   // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""           // Standard components\r\n"
+    "#include ""afxribbon.rc"" \r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\AeroTest.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// RCDATA
+//
+
+IDR_JPG_MYIMAGE         RCDATA                  "res\\data.jpg"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOG 0, 0, 235, 55
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About AeroTestt"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "AeroTest Version 1.0",IDC_STATIC,40,10,119,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2015",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "OK",IDOK,178,7,50,14,WS_GROUP
+END
+
+IDD_AeroTest_DIALOG DIALOGEX 0, 0, 555, 299
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "AeroTest"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,417,261,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,479,261,50,14
+    LTEXT           "TODO: Place dialog controls here.",IDC_STATIC,43,90,136,10
+    EDITTEXT        IDC_MYEDIT,43,37,57,23,ES_AUTOHSCROLL
+    GROUPBOX        "Haha",IDC_STATIC,27,16,88,63
+    CONTROL         "Check1",IDC_MYCHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,132,37,40,10
+    CONTROL         "Radio1",IDC_MYRADIO,"Button",BS_AUTORADIOBUTTON,132,49,40,10
+    COMBOBOX        IDC_MYCOMBO,125,65,59,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    SCROLLBAR       IDC_SCROLLBAR_HOR,7,281,541,11
+    SCROLLBAR       IDC_SCROLLBAR_VERT,538,7,10,250,SBS_VERT
+    CONTROL         "Progress1",IDC_MYPROGRESS,"msctls_progress32",WS_BORDER,38,110,142,14
+    CONTROL         "Slider1",IDC_MYSLIDER,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_TABSTOP,196,18,157,15
+    CONTROL         "",IDC_MYTAB,"SysTabControl32",WS_TABSTOP,197,43,158,94
+    CONTROL         "",IDC_MYLIST,"SysListView32",LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,25,134,160,44
+    CONTROL         "",IDC_MYHOTKEY,"msctls_hotkey32",WS_BORDER | WS_TABSTOP,34,189,141,14
+    CONTROL         "",IDC_MYDATEPICKER,"SysDateTimePick32",DTS_RIGHTALIGN | DTS_UPDOWN | WS_TABSTOP | 0x8,53,212,109,15
+    CONTROL         "",IDC_MYMONTHCALENDAR,"SysMonthCal32",MCS_NOTODAY | MCS_NOTODAYCIRCLE | WS_TABSTOP,200,146,153,105
+    CONTROL         "",IDC_MYPIC,"Static",SS_BLACKFRAME,369,15,160,77
+    LISTBOX         IDC_MYTEXTLIST,370,96,158,65,LBS_SORT | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_MYTREE,"SysTreeView32",WS_BORDER | WS_HSCROLL | WS_TABSTOP,370,172,159,78
+    CONTROL         "",IDC_MYRICHEDIT,"RichEdit20W",ES_AUTOHSCROLL | WS_BORDER | WS_TABSTOP,34,233,142,14
+    CONTROL         "",IDC_MYEDITBROWSER,"MfcEditBrowse",WS_BORDER | WS_TABSTOP | 0x80,34,258,348,14
+END
+
+IDD_PAGE1_DIALOG DIALOGEX 0, 0, 154, 87
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "This is a setting option",IDC_PAGE1_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,30,24,90,10
+    EDITTEXT        IDC_PAGE1_EDIT,29,41,95,26,ES_AUTOHSCROLL
+END
+
+IDD_PAGE2_DIALOG DIALOGEX 0, 0, 154, 87
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "This is the log infromation that will be shown later.",IDC_PAGE2_STATIC,32,18,94,46
+END
+
+IDD_PAGE3_DIALOG DIALOGEX 0, 0, 154, 87
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    PUSHBUTTON      "About",IDC_PAGE3_BTN,49,31,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "AeroTest MFC App"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "AeroTest"
+            VALUE "LegalCopyright", "Copyright (C) 2015"
+            VALUE "OriginalFilename", "AeroTest.EXE"
+            VALUE "ProductName", "AeroTest Application"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_AeroTest_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 548
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 292
+    END
+
+    IDD_PAGE1_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 147
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 80
+    END
+
+    IDD_PAGE2_DIALOG, DIALOG
+    BEGIN
+    END
+
+    IDD_PAGE3_DIALOG, DIALOG
+    BEGIN
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_AeroTest_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_PAGE1_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_PAGE2_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_PAGE3_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_AeroTest_DIALOG DLGINIT
+BEGIN
+    IDC_MYEDITBROWSER, 0x37c, 42, 0
+0x4d3c, 0x4346, 0x6445, 0x7469, 0x7242, 0x776f, 0x6573, 0x4d5f, 0x646f, 
+0x3e65, 0x3c31, 0x4d2f, 0x4346, 0x6445, 0x7469, 0x7242, 0x776f, 0x6573, 
+0x4d5f, 0x646f, 0x3e65, 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_ABOUTBOX            "&About AeroTestt..."
+END
+
+#endif    // Inglés (Estados Unidos) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\AeroTest.rc2"   // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"           // Standard components
+#include "afxribbon.rc" 
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

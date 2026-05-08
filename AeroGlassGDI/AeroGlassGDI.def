@@ -1,0 +1,21 @@
+LIBRARY
+
+EXPORTS
+	AeroAutoSubclass
+	AeroSubClassStatic
+	AeroSubClassButton
+	AeroSubClassListBox
+	AeroSubClassListCtrl
+	AeroSubClassHeaderCtrl
+	AeroSubClassEdit
+	AeroSubClassComboBox
+	AeroSubClassComboBoxEx
+	AeroSubClassAnimation
+	AeroSubClassSlider
+	AeroSubClassSpinCtrl
+	AeroSubClassIPAddressCtrl
+	AeroSubClassDateTimePick
+	AeroSubClassTreeCtrl
+	AeroSubClassCtrl
+	AeroSubClassProgressCtrl
+	AeroSubClassMonthCal
